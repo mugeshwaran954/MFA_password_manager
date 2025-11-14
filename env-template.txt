@@ -1,0 +1,16 @@
+# Server Configuration
+PORT=5000
+NODE_ENV=development
+
+# Email Configuration
+# For now, leave these empty to use test mode (emails will be logged to console)
+# Later, configure with your Gmail credentials if needed
+
+# EMAIL_SERVICE=gmail
+# EMAIL_USER=your-email@gmail.com
+# EMAIL_PASSWORD=your-app-password
+# EMAIL_FROM=your-email@gmail.com
+
+
+
+

@@ -1,0 +1,27 @@
+QUICK SETUP - Copy this to .env file
+=====================================
+
+PORT=5000
+NODE_ENV=development
+
+EMAIL_SERVICE=gmail
+EMAIL_USER=vardhan02092005@gmail.com
+EMAIL_PASSWORD=PASTE_YOUR_16_CHAR_APP_PASSWORD_HERE
+EMAIL_FROM=vardhan02092005@gmail.com
+
+INSTRUCTIONS:
+1. Create a file named .env in the root folder
+2. Copy the above content
+3. Replace PASTE_YOUR_16_CHAR_APP_PASSWORD_HERE with your actual app password (no spaces)
+4. Save the file
+5. Restart server (Ctrl+C then npm run dev)
+
+HOW IT WORKS:
+- User registers with their email (e.g., jothima02092005@gmail.com)
+- When they login and generate master key
+- Email is sent TO their registered email address
+- Email is sent FROM your Gmail account (vardhan02092005@gmail.com)
+
+
+
+
